@@ -3,7 +3,7 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "92"
 path: ["Titlul IV"]
-since: "2026-08-08"
+since: "2026-12-19"
 source: "https://legislatie.just.ro/Public/DetaliiDocument/170007"
 ---
 
@@ -17,12 +17,14 @@ d) inactivitatea temporară înscrisă la registrul comerțului;
 e) durata de funcționare a societății este expirată;
 f) societatea nu mai are organe statutare;
 g) durata deținerii spațiului cu destinația de sediu social este expirată.
+h) persoana impozabilă a emis facturi pentru care are obligația de a le transmite în/prin sistemul național privind factura electronică RO e-Factura, în conformitate cu prevederile art. 5, art. 9^1, art. 10 alin. (1) și art. 10^1 alin. (2) din Ordonanța de urgență a Guvernului nr. 120/2021 privind administrarea, funcționarea și implementarea sistemului național privind factura electronică RO e-Factura și factura electronică în România, precum și pentru completarea Ordonanței Guvernului nr. 78/2000 privind omologarea, eliberarea cărții de identitate a vehiculului și certificarea autenticității vehiculelor rutiere în vederea introducerii pe piață, punerii la dispoziție pe piață, înmatriculării sau înregistrării în România, precum și supravegherea pieței pentru acestea, aprobată cu modificări și completări prin Legea nr. 139/2022, cu modificările și completările ulterioare, și art. LIX alin. (3) din Legea nr. 296/2023 privind unele măsuri fiscal-bugetare pentru asigurarea sustenabilității financiare a României pe termen lung, cu modificările și completările ulterioare, și nu a transmis nicio factură emisă în/prin sistem în ultimele 3 luni consecutive.
 (1^1) Prin excepție de la prevederile alin. (1), contribuabilul/ plătitorul pentru care s-a deschis procedura insolvenței în formă simplificată, contribuabilul/plătitorul care a intrat în faliment sau contribuabilul/plătitorul pentru care s-a pronunțat ori a fost adoptată o hotărâre de dizolvare este declarat inactiv doar dacă se află în situația prevăzută la alin. (1) lit. a).
 (1^2) Contribuabilul/Plătitorul persoană juridică este declarat inactiv și îi sunt aplicabile prevederile din Codul fiscal privind efectele inactivității, dacă se află în una dintre următoarele situații:
 a) nu are cont de plăți în România sau un cont deschis la o unitate a Trezoreriei Statului;
 b) nu a depus situațiile financiare anuale în termen de 5 luni de la împlinirea termenului legal pentru depunerea acestora.
 (2) În cazul prevăzut la alin. (1) lit. a), declararea în inactivitate nu se poate face înainte de împlinirea termenului de 15 zile prevăzut la art. 107 alin. (1).
 (3) În cazurile prevăzute la alin. (1) lit. f) și g), declararea în inactivitate se va face după împlinirea termenului de 30 de zile de la comunicarea către contribuabil/plătitor a unei notificări referitoare la situațiile respective.
+(3^1) În cazul prevăzut la alin. (1) lit. h), declararea în inactivitate se va face după împlinirea termenului de 5 zile de la comunicarea către contribuabil/plătitor a unei notificări referitoare la situația respectivă.
 (4) Declararea ca inactiv a contribuabilului/plătitorului, precum și reactivarea acestuia se efectuează de către organul fiscal central, prin decizie, emisă conform competențelor și procedurii stabilite prin ordin al președintelui A.N.A.F., care se comunică contribuabilului/plătitorului.
 (4^1) Dacă un contribuabil/plătitor declarat inactiv nu se reactivează în termen de un an de la data la care a fost declarat în inactivitate, acesta se dizolvă potrivit actului normativ de înființare, cu excepția societăților reglementate de Legea societăților nr. 31/1990, republicată, cu modificările și completările ulterioare, care se dizolvă potrivit art. VIII din Legea nr. 239/2025 privind stabilirea unor măsuri de redresare și eficientizare a resurselor publice și pentru modificarea și completarea unor acte normative.
 (4^2) În cazul contribuabilului/plătitorului declarat inactiv care nu se reactivează în termen de un an de la data declarării în inactivitate, organul fiscal are obligația de a formula cerere de dizolvare atât în situația în care nu figurează cu obligații fiscale restante, precum și alte creanțe bugetare individualizate în titluri executorii emise potrivit legii și existente în evidența organului fiscal central, cât și în situația în care figurează cu asemenea obligații de plată, dacă nu este subiectul unor sesizări penale.
@@ -32,7 +34,7 @@ b) nu a depus situațiile financiare anuale în termen de 5 luni de la împlinir
 a) își îndeplinește toate obligațiile declarative prevăzute de lege;
 b) nu înregistrează obligații fiscale restante.
 (5^1) Contribuabilul/Plătitorul declarat inactiv conform alin. (1) lit. b) și c) se reactivează dacă sunt îndeplinite, cumulativ, condițiile prevăzute la alin. (5) și dacă organul fiscal central care a propus reactivarea constată că acesta funcționează la domiciliul fiscal declarat.
-(6) În cazul contribuabilului/plătitorului prevăzut la alin. (1) lit. d)-g), în vederea reactivării, pe lângă condițiile prevăzute la alin. (5), trebuie să nu se mai afle în situația pentru care a fost declarat inactiv, conform mențiunilor înscrise în registrele în care a fost înregistrat, precum în nicio altă situație din cele prevăzute la alin. (1) lit. d)-g).
+(6) În cazul contribuabilului/plătitorului prevăzut la alin. (1) lit. d)-g) și h), în vederea reactivării, pe lângă condițiile prevăzute la alin. (5), trebuie să nu se mai afle în situația pentru care a fost declarat inactiv, conform mențiunilor înscrise în registrele în care a fost înregistrat, și în nicio altă situație din cele prevăzute la alin. (1) lit. d)-g) și h).
 (7) Condiția prevăzută la alin. (5) lit. a) se consideră îndeplinită și în cazul în care obligațiile fiscale au fost stabilite, prin decizie, de către organul fiscal central.
 (7^1) Contribuabilul/Plătitorul declarat inactiv conform alin. (1^2) se reactivează dacă sunt îndeplinite condițiile prevăzute la alin. (5) și nu se mai află în situația pentru care a fost declarat inactiv, respectiv are cont de plăți în România sau un cont deschis la o unitate a Trezoreriei Statului ori și-a îndeplinit obligația de depunere a situațiilor financiare anuale și nu se află în nicio altă situație dintre cele prevăzute la alin. (1) lit. d)-g).
 (8) Prin excepție de la prevederile alin. (5), (5^1), (6) și (7^1), contribuabilul/plătitorul pentru care s-a deschis procedura insolvenței în formă simplificată, contribuabilul/plătitorul care a intrat în faliment sau contribuabilul/plătitorul pentru care s-a pronunțat ori a fost adoptată o hotărâre de dizolvare se reactivează de organul fiscal central, la cererea acestora, după îndeplinirea obligațiilor declarative.
@@ -51,9 +53,13 @@ e) alte mențiuni.
 
 ## Note
 
+> (la 19-12-2026, Alineatul (1) , Articolul 92 , Titlul IV a fost completat de Punctul 3. , Articolul 12 , Capitolul I din ORDONANȚA DE URGENȚĂ nr. 54 din 18 decembrie 2026, publicată în MONITORUL OFICIAL nr. 1038 din 19 decembrie 2026 )
+
 > (la 03-09-2017, Articolul 92 din Titlul IV a fost completat de Punctul 18, Articolul I din ORDONANȚA nr. 30 din 30 august 2017, publicată în MONITORUL OFICIAL nr. 708 din 31 august 2017 )
 
 > (la 18-12-2025, Articolul 92 , Titlul IV a fost completat de Punctul 3. , Articolul I din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )
+
+> (la 19-12-2026, Articolul 92 , Titlul IV a fost completat de Punctul 4. , Articolul 12 , Capitolul I din ORDONANȚA DE URGENȚĂ nr. 54 din 18 decembrie 2026, publicată în MONITORUL OFICIAL nr. 1038 din 19 decembrie 2026 )
 
 > (la 18-12-2025, Articolul 92 , Titlul IV a fost completat de Punctul 4. , Articolul I din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )
 
@@ -67,7 +73,7 @@ e) alte mențiuni.
 
 > (la 06-12-2016, Articolul 92 din Titlul IV a fost completat de Punctul 3, Articolul II din ORDONANȚA DE URGENȚĂ nr. 84 din 16 noiembrie 2016, publicată în MONITORUL OFICIAL nr. 977 din 06 decembrie 2016 )
 
-> (la 06-12-2016, Alineatul (6) din Articolul 92 , Titlul IV a fost modificat de Punctul 2, Articolul II din ORDONANȚA DE URGENȚĂ nr. 84 din 16 noiembrie 2016, publicată în MONITORUL OFICIAL nr. 977 din 06 decembrie 2016 )
+> (la 19-12-2026, Alineatul (6) , Articolul 92 , Titlul IV a fost modificat de Punctul 5. , Articolul 12 , Capitolul I din ORDONANȚA DE URGENȚĂ nr. 54 din 18 decembrie 2026, publicată în MONITORUL OFICIAL nr. 1038 din 19 decembrie 2026 )
 
 > (la 18-12-2025, Articolul 92 , Titlul IV a fost completat de Punctul 5. , Articolul I din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )
 
