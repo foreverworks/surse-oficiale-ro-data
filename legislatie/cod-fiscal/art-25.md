@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2026-05-08"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/309361"
+since: "2026-12-19"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/171282"
 ---
 
 # Articolul 25 - Cheltuieli
@@ -110,6 +110,8 @@ c) abrogată.
 (15) Cheltuielile aferente procesului de admitere/menținere la tranzacționare a acțiunilor, luate în calcul pentru aplicarea deducerilor suplimentare prevăzute la alin. (14), sunt cele stabilite prin ordin al ministrului finanțelor.
 
 ## Note
+
+> Conform alin. (3) al art. 65 din ORDONANȚA DE URGENȚĂ nr. 54 din 18 decembrie 2026, publicată în MONITORUL OFICIAL nr. 1038 din 19 decembrie 2026, prin derogare de la prevederile art. 25 alin. (1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, cheltuielile legate de darea în folosință gratuită și punerea la dispoziție, amenajare și întreținere a imobilelor prevăzute la alin. (1) sunt deductibile pentru determinarea rezultatului fiscal.
 
 > (la 24-12-2020, Articolul 25 din Capitolul II , Titlul II a fost completat de Punctul 8, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
