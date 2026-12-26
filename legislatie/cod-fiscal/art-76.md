@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "76"
 path: ["Titlul IV","Capitolul III"]
-since: "2026-10-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/314311"
+since: "2026-12-26"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/317403"
 ---
 
 # Articolul 76 - Definirea veniturilor din salarii și asimilate salariilor
@@ -134,6 +134,23 @@ j) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 > (5) Prin derogare de la prevederile art. 146 alin. (5^6) și ale art. 168 alin. (6^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, pentru veniturile aferente anului 2025, nivelul salariului de bază minim brut pe țară garantat în plată în vigoare în luna pentru care se aplică prevederile art. 146 alin. (5^6)-(5^9) și ale art. 168 alin. (6^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, se diminuează cu suma de 300 lei lunar.
 > (6) Prevederile prezentului articol se aplică veniturilor aferente lunilor ianuarie-decembrie 2025 inclusiv.
 
+> Reproducem mai jos prevederile art. 60 din ORDONANȚA DE URGENȚĂ nr. 54 din 18 decembrie 2026, publicată în MONITORUL OFICIAL nr. 1038 din 19 decembrie 2026:
+> Articolul 60
+> (1) Prin derogare de la prevederile art. 78, art. 139 alin. (1), art. 140, art. 157 alin. (1) și ale art. 220^4 alin. (1) din Legea nr. 227/2015, cu modificările și completările ulterioare, în cazul salariaților care desfășoară activitate în baza contractului individual de muncă, încadrați cu normă întreagă, la locul unde se află funcția de bază, pentru suma de 200 lei/lună din veniturile din salarii și asimilate salariilor aferente perioadei 1 ianuarie-30 iunie 2027, respectiv pentru suma de 100 lei/lună, din veniturile din salarii și asimilate salariilor aferente perioadei 1 iulie-31 decembrie 2027, nu se datorează impozit pe venit și contribuții sociale obligatorii dacă sunt îndeplinite cumulativ următoarele condiții:
+> a) nivelul salariului de bază brut lunar stabilit potrivit contractului individual de muncă, fără a include sporuri și alte adaosuri, este egal cu nivelul salariului minim brut pe țară garantat în plată stabilit prin act normativ, în vigoare în luna căreia îi sunt aferente veniturile;
+> b) venitul brut realizat din salarii și asimilate salariilor, astfel cum este definit la art. 76 alin. (1)-(3) din Legea nr. 227/2015, cu modificările și completările ulterioare, fără a include contravaloarea tichetelor de masă, voucherelor de vacanță, respectiv indemnizația de hrană, după caz, acordate potrivit legii, în baza aceluiași contract individual de muncă, pentru aceeași lună, nu depășește nivelul de 4.600 lei inclusiv în perioada cuprinsă între 1 ianuarie 2027-30 iunie 2027, respectiv nivelul de 4.800 lei inclusiv în perioada cuprinsă între 1 iulie 2027-31 decembrie 2027.
+> (2) Condiția prevăzută la alin. (1) lit. a) nu se consideră a fi îndeplinită dacă, în perioada cuprinsă între data intrării în vigoare a prezentei ordonanțe de urgență și data de 31 decembrie 2027, este diminuat nivelul salariului de bază brut lunar stabilit potrivit contractului individual de muncă, fără a include sporuri și alte adaosuri.
+> (3) Prevederile alin. (1) și (2) se aplică în aceleași condiții și în cazul veniturilor din salarii și asimilate salariilor, astfel cum sunt definite la art. 76 alin. (1)-(3) din Legea nr. 227/2015, cu modificările și completările ulterioare, obținute în baza unui raport de serviciu, potrivit legii.
+> (4) Suma de 200 lei, respectiv suma de 100 lei prevăzută la alin. (1) se diminuează în funcție de:
+> a) perioada din lună în care salariul de bază/solda lunar(ă) din contractul individual de muncă sau raportul de serviciu, după caz, este menținut(ă) la nivelul salariului minim brut pe țară garantat în plată stabilit prin act normativ;
+> b) data de la care angajații noi sunt încadrați în muncă la un nivel al salariului/soldei lunar(e), după caz, egal cu nivelul salariului minim brut pe țară garantat în plată;
+> c) fracția din lună pentru care se determină veniturile din salarii și asimilate salariilor;
+> d) data de la care încetează contractul individual de muncă/raportul de serviciu, după caz.
+> (5) Prin derogare de la prevederile art. 146 alin. (5^6) și ale art. 168 alin. (6^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, nivelul salariului de bază minim brut pe țară garantat în plată în vigoare în luna pentru care se aplică prevederile art. 146 alin. (5^6)-(5^9) și ale art. 168 alin. (6^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, se diminuează astfel:
+> a) pentru veniturile aferente perioadei 1 ianuarie-30 iunie 2027, cu suma de 200 lei lunar;
+> b) pentru veniturile aferente perioadei 1 iulie-31 decembrie 2027, cu suma de 100 lei lunar.
+> (6) Prevederile prezentului articol se aplică veniturilor aferente lunilor ianuarie-decembrie 2027 inclusiv.
+
 > (la 15-12-2023, Litera k), Alineatul (2), Articolul 76, Capitolul III, Titlul IV a fost modificată de Punctul 52., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 01-01-2023, Alineatul (2) din Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 32, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
@@ -145,6 +162,23 @@ j) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 > (la 24-12-2020, Litera p) din Alineatul (2) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 34, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
 > (la 01-01-2018, Litera r^1) din Alineatul (2) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 21, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
+
+> Reproducem mai jos prevederile art. 60 din ORDONANȚA DE URGENȚĂ nr. 54 din 18 decembrie 2026, publicată în MONITORUL OFICIAL nr. 1038 din 19 decembrie 2026:
+> Articolul 60
+> (1) Prin derogare de la prevederile art. 78, art. 139 alin. (1), art. 140, art. 157 alin. (1) și ale art. 220^4 alin. (1) din Legea nr. 227/2015, cu modificările și completările ulterioare, în cazul salariaților care desfășoară activitate în baza contractului individual de muncă, încadrați cu normă întreagă, la locul unde se află funcția de bază, pentru suma de 200 lei/lună din veniturile din salarii și asimilate salariilor aferente perioadei 1 ianuarie-30 iunie 2027, respectiv pentru suma de 100 lei/lună, din veniturile din salarii și asimilate salariilor aferente perioadei 1 iulie-31 decembrie 2027, nu se datorează impozit pe venit și contribuții sociale obligatorii dacă sunt îndeplinite cumulativ următoarele condiții:
+> a) nivelul salariului de bază brut lunar stabilit potrivit contractului individual de muncă, fără a include sporuri și alte adaosuri, este egal cu nivelul salariului minim brut pe țară garantat în plată stabilit prin act normativ, în vigoare în luna căreia îi sunt aferente veniturile;
+> b) venitul brut realizat din salarii și asimilate salariilor, astfel cum este definit la art. 76 alin. (1)-(3) din Legea nr. 227/2015, cu modificările și completările ulterioare, fără a include contravaloarea tichetelor de masă, voucherelor de vacanță, respectiv indemnizația de hrană, după caz, acordate potrivit legii, în baza aceluiași contract individual de muncă, pentru aceeași lună, nu depășește nivelul de 4.600 lei inclusiv în perioada cuprinsă între 1 ianuarie 2027-30 iunie 2027, respectiv nivelul de 4.800 lei inclusiv în perioada cuprinsă între 1 iulie 2027-31 decembrie 2027.
+> (2) Condiția prevăzută la alin. (1) lit. a) nu se consideră a fi îndeplinită dacă, în perioada cuprinsă între data intrării în vigoare a prezentei ordonanțe de urgență și data de 31 decembrie 2027, este diminuat nivelul salariului de bază brut lunar stabilit potrivit contractului individual de muncă, fără a include sporuri și alte adaosuri.
+> (3) Prevederile alin. (1) și (2) se aplică în aceleași condiții și în cazul veniturilor din salarii și asimilate salariilor, astfel cum sunt definite la art. 76 alin. (1)-(3) din Legea nr. 227/2015, cu modificările și completările ulterioare, obținute în baza unui raport de serviciu, potrivit legii.
+> (4) Suma de 200 lei, respectiv suma de 100 lei prevăzută la alin. (1) se diminuează în funcție de:
+> a) perioada din lună în care salariul de bază/solda lunar(ă) din contractul individual de muncă sau raportul de serviciu, după caz, este menținut(ă) la nivelul salariului minim brut pe țară garantat în plată stabilit prin act normativ;
+> b) data de la care angajații noi sunt încadrați în muncă la un nivel al salariului/soldei lunar(e), după caz, egal cu nivelul salariului minim brut pe țară garantat în plată;
+> c) fracția din lună pentru care se determină veniturile din salarii și asimilate salariilor;
+> d) data de la care încetează contractul individual de muncă/raportul de serviciu, după caz.
+> (5) Prin derogare de la prevederile art. 146 alin. (5^6) și ale art. 168 alin. (6^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, nivelul salariului de bază minim brut pe țară garantat în plată în vigoare în luna pentru care se aplică prevederile art. 146 alin. (5^6)-(5^9) și ale art. 168 alin. (6^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, se diminuează astfel:
+> a) pentru veniturile aferente perioadei 1 ianuarie-30 iunie 2027, cu suma de 200 lei lunar;
+> b) pentru veniturile aferente perioadei 1 iulie-31 decembrie 2027, cu suma de 100 lei lunar.
+> (6) Prevederile prezentului articol se aplică veniturilor aferente lunilor ianuarie-decembrie 2027 inclusiv.
 
 > (la 24-12-2020, Prima teză a alineatului (3) din Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 35, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
@@ -163,6 +197,23 @@ j) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 > (la 29-12-2018, Alineatul (3) din Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 3, Articolul 66, Capitolul III din ORDONANȚA DE URGENȚĂ nr. 114 din 28 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1116 din 29 decembrie 2018 )
 
 > A se vedea Nota de la art. 78.
+
+> Reproducem mai jos prevederile art. 60 din ORDONANȚA DE URGENȚĂ nr. 54 din 18 decembrie 2026, publicată în MONITORUL OFICIAL nr. 1038 din 19 decembrie 2026:
+> Articolul 60
+> (1) Prin derogare de la prevederile art. 78, art. 139 alin. (1), art. 140, art. 157 alin. (1) și ale art. 220^4 alin. (1) din Legea nr. 227/2015, cu modificările și completările ulterioare, în cazul salariaților care desfășoară activitate în baza contractului individual de muncă, încadrați cu normă întreagă, la locul unde se află funcția de bază, pentru suma de 200 lei/lună din veniturile din salarii și asimilate salariilor aferente perioadei 1 ianuarie-30 iunie 2027, respectiv pentru suma de 100 lei/lună, din veniturile din salarii și asimilate salariilor aferente perioadei 1 iulie-31 decembrie 2027, nu se datorează impozit pe venit și contribuții sociale obligatorii dacă sunt îndeplinite cumulativ următoarele condiții:
+> a) nivelul salariului de bază brut lunar stabilit potrivit contractului individual de muncă, fără a include sporuri și alte adaosuri, este egal cu nivelul salariului minim brut pe țară garantat în plată stabilit prin act normativ, în vigoare în luna căreia îi sunt aferente veniturile;
+> b) venitul brut realizat din salarii și asimilate salariilor, astfel cum este definit la art. 76 alin. (1)-(3) din Legea nr. 227/2015, cu modificările și completările ulterioare, fără a include contravaloarea tichetelor de masă, voucherelor de vacanță, respectiv indemnizația de hrană, după caz, acordate potrivit legii, în baza aceluiași contract individual de muncă, pentru aceeași lună, nu depășește nivelul de 4.600 lei inclusiv în perioada cuprinsă între 1 ianuarie 2027-30 iunie 2027, respectiv nivelul de 4.800 lei inclusiv în perioada cuprinsă între 1 iulie 2027-31 decembrie 2027.
+> (2) Condiția prevăzută la alin. (1) lit. a) nu se consideră a fi îndeplinită dacă, în perioada cuprinsă între data intrării în vigoare a prezentei ordonanțe de urgență și data de 31 decembrie 2027, este diminuat nivelul salariului de bază brut lunar stabilit potrivit contractului individual de muncă, fără a include sporuri și alte adaosuri.
+> (3) Prevederile alin. (1) și (2) se aplică în aceleași condiții și în cazul veniturilor din salarii și asimilate salariilor, astfel cum sunt definite la art. 76 alin. (1)-(3) din Legea nr. 227/2015, cu modificările și completările ulterioare, obținute în baza unui raport de serviciu, potrivit legii.
+> (4) Suma de 200 lei, respectiv suma de 100 lei prevăzută la alin. (1) se diminuează în funcție de:
+> a) perioada din lună în care salariul de bază/solda lunar(ă) din contractul individual de muncă sau raportul de serviciu, după caz, este menținut(ă) la nivelul salariului minim brut pe țară garantat în plată stabilit prin act normativ;
+> b) data de la care angajații noi sunt încadrați în muncă la un nivel al salariului/soldei lunar(e), după caz, egal cu nivelul salariului minim brut pe țară garantat în plată;
+> c) fracția din lună pentru care se determină veniturile din salarii și asimilate salariilor;
+> d) data de la care încetează contractul individual de muncă/raportul de serviciu, după caz.
+> (5) Prin derogare de la prevederile art. 146 alin. (5^6) și ale art. 168 alin. (6^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, nivelul salariului de bază minim brut pe țară garantat în plată în vigoare în luna pentru care se aplică prevederile art. 146 alin. (5^6)-(5^9) și ale art. 168 alin. (6^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, se diminuează astfel:
+> a) pentru veniturile aferente perioadei 1 ianuarie-30 iunie 2027, cu suma de 200 lei lunar;
+> b) pentru veniturile aferente perioadei 1 iulie-31 decembrie 2027, cu suma de 100 lei lunar.
+> (6) Prevederile prezentului articol se aplică veniturilor aferente lunilor ianuarie-decembrie 2027 inclusiv.
 
 > (la 01-01-2023, Litera a) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 35, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
