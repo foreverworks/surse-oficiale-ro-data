@@ -2,14 +2,14 @@
 code: "cod-administrativ"
 title: "Codul administrativ"
 act: "OUG nr. 57/2019"
-consolidation: "2026-12-19"
+consolidation: "2026-12-26"
 document_id: 215925
 source: "https://legislatie.just.ro/Public/DetaliiDocument/215925"
 ---
 
 # Codul administrativ
 
-OUG nr. 57/2019, consolidated form in force from 2026-12-19. Source: https://legislatie.just.ro/Public/DetaliiDocument/215925
+OUG nr. 57/2019, consolidated form in force from 2026-12-26. Source: https://legislatie.just.ro/Public/DetaliiDocument/215925
 
 - [Articolul 1 - Obiectul de reglementare](art-1.md)
 - [Articolul 2 - Autoritățile administrației publice centrale](art-2.md)
@@ -406,6 +406,7 @@ OUG nr. 57/2019, consolidated form in force from 2026-12-19. Source: https://leg
 - [Articolul 363 - Reguli speciale privind procedura de vânzare a bunurilor din domeniul privat](art-363.md)
 - [Articolul 364 - Excepții de la regulile privind procedura de vânzare a bunurilor din domeniul privat](art-364.md)
 - [Articolul 364^1](art-364_1.md)
+- [Articolul 364^2 - Tranzacțiile](art-364_2.md)
 - [Articolul 365 - Obiectul reglementării](art-365.md)
 - [Articolul 366 - Dispoziții privind completarea cu normele speciale](art-366.md)
 - [Articolul 367 - Dispoziții privind completarea cu alte categorii de norme](art-367.md)
