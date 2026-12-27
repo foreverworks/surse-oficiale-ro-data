@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2026-12-26"
-document_id: 317403
-source: "https://legislatie.just.ro/Public/DetaliiDocument/317403"
+consolidation: "2026-12-27"
+document_id: 171282
+source: "https://legislatie.just.ro/Public/DetaliiDocument/171282"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2026-12-26. Source: https://legislatie.just.ro/Public/DetaliiDocument/317403
+Legea nr. 227/2015, consolidated form in force from 2026-12-27. Source: https://legislatie.just.ro/Public/DetaliiDocument/171282
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -230,7 +230,7 @@ Legea nr. 227/2015, consolidated form in force from 2026-12-26. Source: https://
 - [Articolul 157^4 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice prevăzute la art. 153 alin. (1) lit. f^4) și f^5)](art-157_4.md)
 - [Articolul 157^5 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate de persoanele fizice prevăzute la art. 153 alin. (1) lit. f^6)](art-157_5.md)
 - [Articolul 157^6 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice care realizează venituri din pensii prevăzute la art. 155 alin. (1) lit. a^2)](art-157_6.md)
-- [Articolul 157^7 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice care realizează venituri din cele prevăzute la art. 155 alin. (1) lit. k)](art-157_7.md)
+- [Articolul 157^7](art-157_7.md)
 - [Articolul 157^8 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice care realizează venituri din cele prevăzute la art. 155 alin. (1) lit. l)](art-157_8.md)
 - [Articolul 157^9](art-157_9.md)
 - [Articolul 158](art-158.md)
