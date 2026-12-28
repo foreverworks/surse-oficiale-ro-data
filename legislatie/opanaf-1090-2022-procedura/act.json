@@ -1,0 +1,24 @@
+{
+  "title": "PROCEDURĂ din 9 iunie 2022 de comunicare prin mijloace electronice de transmitere la distanță între organul fiscal central și persoanele fizice, persoanele juridice și alte entități fără personalitate juridică",
+  "form": "basic",
+  "consolidation": "2022-06-24",
+  "document_id": 256458,
+  "versions": [],
+  "preamble": "",
+  "divisions": [
+    {"kind":"chapter","label":"Capitolul I","name":"Reguli generale","depth":0,"firstArticle":"1","lastArticle":"4"},
+    {"kind":"chapter","label":"Capitolul II","name":"Mijloacele de identificare electronică a persoanelor fizice, persoanelor juridice și a altor entități fără personalitate juridică în mediul electronic","depth":0,"firstArticle":"5","lastArticle":"8"},
+    {"kind":"chapter","label":"Capitolul III","name":"Identificarea în mediul electronic și înregistrarea ca utilizator SPV a persoanelor fizice, persoanelor juridice și a altor entități fără personalitate juridică, precum și a reprezentanților sau împuterniciților acestora","depth":0,"firstArticle":"9","lastArticle":"19"},
+    {"kind":"section","label":"Secțiunea 1","name":"Identificarea în mediul electronic prin certificat calificat și înregistrarea ca utilizator SPV a persoanelor care dețin certificat calificat","depth":1,"firstArticle":"9","lastArticle":"11"},
+    {"kind":"section","label":"Secțiunea a 2-a","name":"Identificarea în mediul electronic și înregistrarea ca utilizator SPV a persoanelor juridice, a entităților fără personalitate juridică, a reprezentanților, precum și a împuterniciților","depth":1,"firstArticle":"12","lastArticle":"16"},
+    {"kind":"section","label":"Secțiunea A 3-A","name":"Identificarea persoanei fizice prin NPOTP și înregistrarea ca utilizator SPV","depth":1,"firstArticle":"17","lastArticle":"19"},
+    {"kind":"chapter","label":"Capitolul IV","name":"Documente, informații comunicate prin SPV și efectuarea plăților","depth":0,"firstArticle":"20","lastArticle":"24"},
+    {"kind":"chapter","label":"Capitolul V","name":"Renunțarea, oprirea accesului și modificarea termenilor și condițiilor de utilizare a SPV","depth":0,"firstArticle":"25","lastArticle":"27"},
+    {"kind":"chapter","label":"Capitolul VI","name":"Funcționalități ale SPV","depth":0,"firstArticle":"28","lastArticle":"30"},
+    {"kind":"chapter","label":"Capitolul VII","name":"Reguli privind furnizarea și utilizarea serviciilor prevăzute la cap. VI disponibile pe portalul Agenției Naționale de Administrare Fiscală","depth":0,"firstArticle":"31","lastArticle":"34"},
+    {"kind":"annex","label":"Anexa nr. 1","name":"la procedură","depth":0},
+    {"kind":"annex","label":"Anexa nr. 2","name":"la procedură","depth":0},
+    {"kind":"annex","label":"Anexa nr. 3","name":"la procedură","depth":0}
+  ],
+  "passages": []
+}

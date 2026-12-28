@@ -1,0 +1,18 @@
+{
+  "title": "ORDIN nr. 2.634 din 5 noiembrie 2015 privind documentele financiar-contabile",
+  "form": "consolidated",
+  "consolidation": "2024-08-01",
+  "document_id": 173682,
+  "versions": [
+    {"document_id":173682,"consolidated_on":"2024-08-01"},
+    {"document_id":267710,"consolidated_on":"2023-05-24"}
+  ],
+  "preamble": "În temeiul art. 10 alin. (4) din Hotărârea Guvernului nr. 34/2009 privind organizarea și funcționarea Ministerului Finanțelor Publice, cu modificările și completările ulterioare,\navând în vedere prevederile art. 4 alin. (1) și art. 25 alin. (2) din Legea contabilității nr. 82/1991, republicată, cu modificările și completările ulterioare,\nministrul finanțelor publice emite următorul ordin:",
+  "divisions": [
+    {"kind":"annex","label":"Anexa nr. 1","name":"","depth":0},
+    {"kind":"annex","label":"Anexa nr. 2","name":"","depth":0},
+    {"kind":"annex","label":"Anexa nr. 3","name":"","depth":0},
+    {"kind":"annex","label":"Anexa nr. 4","name":"","depth":0}
+  ],
+  "passages": []
+}

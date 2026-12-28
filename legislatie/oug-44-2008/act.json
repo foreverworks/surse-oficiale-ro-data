@@ -1,0 +1,26 @@
+{
+  "title": "ORDONANȚĂ DE URGENȚĂ nr. 44 din 16 aprilie 2008 privind desfășurarea activităților economice de către persoanele fizice autorizate, întreprinderile individuale și întreprinderile familiale",
+  "form": "consolidated",
+  "consolidation": "2022-11-26",
+  "document_id": 91808,
+  "versions": [
+    {"document_id":91808,"consolidated_on":"2022-11-26"},
+    {"document_id":254138,"consolidated_on":"2022-05-09"},
+    {"document_id":182763,"consolidated_on":"2017-01-17"},
+    {"document_id":159519,"consolidated_on":"2014-02-09"},
+    {"document_id":128759,"consolidated_on":"2011-05-19"},
+    {"document_id":105365,"consolidated_on":"2009-04-24"}
+  ],
+  "preamble": "Având în vedere că Legea nr. 300/2004 privind autorizarea persoanelor fizice și a asociațiilor familiale care desfășoară activități economice în mod independent, cu modificările și completările ulterioare, a condus la disfuncționalități în activitatea de autorizare, prevederile sale fiind interpretate în mod diferit de autoritățile publice locale desemnate cu aplicarea lor, pașii care trebuie parcurși de către solicitanți diferind de la o primărie la alta,\nluând în considerare că Legea nr. 300/2004, cu modificările și completările ulterioare, prevede obligativitatea parcurgerii unei proceduri de înregistrare în registrul comerțului, în procedura emiterii autorizației de către autoritățile publice locale, prezentul act normativ conduce la reducerea birocrației, combaterea corupției și la scurtarea termenelor de eliberare a autorizațiilor, întrucât cuprinde dispoziții care conduc la simplificarea procesului de autorizare și înregistrare a celor care doresc să desfășoare o activitate economică în una dintre cele mai simple forme ale acesteia, fiind stabilite criterii care nu lasă loc interpretării arbitrare și fiind mutată procedura de autorizare și înregistrare în întregime la registrul comerțului, ceea ce scurtează etapele pe care trebuie să le parcurgă un solicitant și vine în întâmpinarea acestuia cu personal calificat și cu o procedură care deja și-a dovedit eficiența în cazul societăților comerciale.\nÎn condițiile în care absența unor măsuri active de stimulare a mediului de afaceri, inclusiv prin reducerea procedurilor administrative, și de creare a noi locuri de muncă conduce la prejudicierea dezvoltării durabile și sustenabile a României și la încetinirea ritmului de creștere economică,\nținând cont de faptul că autorizațiile care intră în acest moment sub incidența dispozițiilor Legii nr. 300/2004, cu modificările și completările ulterioare, acoperă domenii de o deosebită importanță socială și economică, menținerea dificultăților actuale de aplicare a procedurii de autorizare putând genera grave disfuncționalități în desfășurarea normală a respectivelor activități,\nîn temeiul art. 115 alin. (4) din Constituția României, republicată,\nGuvernul României adoptă prezenta ordonanță de urgență.",
+  "divisions": [
+    {"kind":"chapter","label":"Capitolul I","name":"Dispoziții generale","depth":0,"firstArticle":"1","lastArticle":"6"},
+    {"kind":"chapter","label":"Capitolul II","name":"Înregistrarea și autorizarea funcționării","depth":0,"firstArticle":"7","lastArticle":"15"},
+    {"kind":"chapter","label":"Capitolul III","name":"Regimul juridic al PFA, al întreprinzătorilor titulari ai întreprinderilor individuale și al întreprinderilor familiale","depth":0,"firstArticle":"16","lastArticle":"34"},
+    {"kind":"section","label":"Secțiunea 1","name":"Regimul juridic al PFA","depth":1,"firstArticle":"16","lastArticle":"21^1"},
+    {"kind":"section","label":"Secțiunea a 2-a","name":"Regimul juridic al întreprinzătorului persoană fizică titular al întreprinderii individuale","depth":1,"firstArticle":"22","lastArticle":"27"},
+    {"kind":"section","label":"Secțiunea a 3-a","name":"Regimul juridic al întreprinderii familiale","depth":1,"firstArticle":"28","lastArticle":"34"},
+    {"kind":"chapter","label":"Capitolul IV","name":"Dispoziții finale","depth":0,"firstArticle":"35","lastArticle":"44"},
+    {"kind":"annex","label":"Anexă","name":"","depth":0}
+  ],
+  "passages": []
+}

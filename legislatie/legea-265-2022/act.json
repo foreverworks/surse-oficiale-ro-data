@@ -1,0 +1,35 @@
+{
+  "title": "LEGE nr. 265 din 22 iulie 2022 privind registrul comerțului și pentru modificarea și completarea altor acte normative cu incidență asupra înregistrării în registrul comerțului",
+  "form": "consolidated",
+  "consolidation": "2026-12-11",
+  "document_id": 257835,
+  "versions": [
+    {"document_id":257835,"consolidated_on":"2026-12-11"},
+    {"document_id":288036,"consolidated_on":"2024-09-12"},
+    {"document_id":268266,"consolidated_on":"2023-07-23"}
+  ],
+  "preamble": "Parlamentul României adoptă prezenta lege.",
+  "divisions": [
+    {"kind":"chapter","label":"Capitolul I","name":"Dispoziții generale","depth":0,"firstArticle":"1","lastArticle":"18"},
+    {"kind":"section","label":"Secțiunea 1","name":"Domeniul de aplicare","depth":1,"firstArticle":"1","lastArticle":"3"},
+    {"kind":"section","label":"Secțiunea a 2-a","name":"Registrul comerțului - serviciu public de interes general","depth":1,"firstArticle":"4","lastArticle":"14^1"},
+    {"kind":"section","label":"Secțiunea a 3-a","name":"Buletinul electronic al registrului comerțului și publicarea actelor","depth":1,"firstArticle":"15","lastArticle":"16"},
+    {"kind":"section","label":"Secțiunea a 4-a","name":"Registrul beneficiarilor reali","depth":1,"firstArticle":"17","lastArticle":"18"},
+    {"kind":"chapter","label":"Capitolul II","name":"Organizarea Oficiului Național al Registrului Comerțului și a oficiilor registrului comerțului","depth":0,"firstArticle":"19","lastArticle":"27"},
+    {"kind":"chapter","label":"Capitolul III","name":"Statutul registratorului","depth":0,"firstArticle":"28","lastArticle":"40"},
+    {"kind":"chapter","label":"Capitolul IV","name":"Procedura de înregistrare","depth":0,"firstArticle":"41","lastArticle":"142"},
+    {"kind":"section","label":"Secțiunea 1","name":"Dispoziții generale","depth":1,"firstArticle":"41","lastArticle":"47"},
+    {"kind":"section","label":"Secțiunea a 2-a","name":"Verificarea disponibilității și rezervarea firmei","depth":1,"firstArticle":"48","lastArticle":"70"},
+    {"kind":"section","label":"Secțiunea a 3-a","name":"Cererea de înregistrare","depth":1,"firstArticle":"71","lastArticle":"78"},
+    {"kind":"section","label":"Secțiunea a 4-a","name":"Semnarea cererii","depth":1,"firstArticle":"79","lastArticle":"83"},
+    {"kind":"section","label":"Secțiunea a 5-a","name":"Depunerea cererii de înregistrare și a altor tipuri de cereri","depth":1,"firstArticle":"84","lastArticle":"87"},
+    {"kind":"section","label":"Secțiunea a 6-a","name":"Acte și fapte care se înregistrează în registrul comerțului","depth":1,"firstArticle":"88","lastArticle":"104"},
+    {"kind":"section","label":"Secțiunea a 7-a","name":"Procedura în fața registratorului","depth":1,"firstArticle":"105","lastArticle":"117"},
+    {"kind":"section","label":"Secțiunea a 8-a","name":"Procedura în fața instanței de judecată","depth":1,"firstArticle":"118","lastArticle":"120"},
+    {"kind":"section","label":"Secțiunea a 9-a","name":"Înregistrarea declarației pe propria răspundere cu privire la îndeplinirea condițiilor de funcționare/ desfășurare a activității","depth":1,"firstArticle":"121","lastArticle":"124"},
+    {"kind":"section","label":"Secțiunea a 10-a","name":"Atribuirea codului unic de înregistrare și înregistrarea fiscală a profesioniștilor care au obligația înregistrării în registrul comerțului","depth":1,"firstArticle":"125","lastArticle":"142"},
+    {"kind":"annex","label":"Anexa nr. 1","name":"","depth":0},
+    {"kind":"annex","label":"Anexa nr. 2","name":"","depth":0}
+  ],
+  "passages": []
+}
