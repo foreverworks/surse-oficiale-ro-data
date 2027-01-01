@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "47"
 path: ["Titlul III","Capitolul IV"]
-since: "2022-09-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258163"
+since: "2027-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/170007"
 ---
 
 # Articolul 47 - Comunicarea actului administrativ fiscal
@@ -61,3 +61,6 @@ g) semnătura celui care a afișat înștiințarea.
 > (la 25-07-2022, Articolul 47 din Capitolul IV , Titlul III a fost completat de Articolul II din LEGEA nr. 252 din 20 iulie 2022, publicată în MONITORUL OFICIAL nr. 742 din 22 iulie 2022 )
 
 > (la 03-09-2017, Articolul 47 din Capitolul IV , Titlul III a fost modificat de Punctul 9, Articolul I din ORDONANȚA nr. 30 din 30 august 2017, publicată în MONITORUL OFICIAL nr. 708 din 31 august 2017 )
+
+> Decizie de admitere: RIL nr. 16/2026, publicată în Monitorul Oficial nr. 1047 din 22 decembrie 2026:
+> În interpretarea și aplicarea unitară a dispozițiilor art. 3 alin. (2) și ale art. 47 din Legea nr. 207/2015 privind Codul de procedură fiscală, cu modificările și completările ulterioare, raportate la dispozițiile art. 163 alin. (6) din Codul de procedură civilă, comunicarea către contribuabil/plătitor a actului administrativ fiscal emis pe suport hârtie, prin poștă, cu scrisoare recomandată cu confirmare de primire, reprezintă o comunicare legală doar în situația în care actul este înmânat destinatarului sau, în lipsa acestuia de la domiciliul fiscal, împuternicitului autorizat să primească trimiterea poștală.

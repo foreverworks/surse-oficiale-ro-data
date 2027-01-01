@@ -3,7 +3,7 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "7"
 path: ["Titlul I","Capitolul II"]
-since: "2026-12-19"
+since: "2027-01-01"
 source: "https://legislatie.just.ro/Public/DetaliiDocument/170007"
 ---
 
@@ -30,7 +30,7 @@ g) criterii cu privire la informațiile/faptele înscrise în cazierul fiscal.
 (7^1) În cadrul criteriilor generale prevăzute la alin. (7) se vor avea în vedere inclusiv criteriile de natură economică.
 (8) Dezvoltarea claselor principale de risc în subclase de risc și dezvoltarea criteriilor generale în subcriterii, precum și procedurile de stabilire a subclaselor și subcriteriilor se aprobă prin ordin al președintelui A.N.A.F.
 (9) Procedura de soluționare a contestațiilor nu se realizează în funcție de clasa/subclasa de risc.
-(10) Analiza de risc se efectuează periodic, caz în care organul fiscal stabilește și clasa/subclasa de risc fiscal a contribuabilului. Clasa/Subclasa de risc fiscal se comunică contribuabilului, la cererea acestuia, prin orice mijloc de comunicare care asigură dovada primirii informației, cu excepția cazului în care obiective de interes general justifică restrângerea accesului la această informație.
+(10) Analiza de risc se efectuează periodic, caz în care organul fiscal stabilește și clasa/subclasa de risc fiscal a contribuabilului.
 (11) Contribuabilul nu poate face obiecții cu privire la modul de stabilire a riscului și a clasei/subclasei de risc fiscal în care a fost încadrat.
 (12) Procedurile de administrare corespunzătoare fiecărei clase/subclase de risc fiscal se stabilesc prin ordin al președintelui A.N.A.F.
 (13) Ordinele prevăzute la alin. (8) și (12) se elaborează în termen de 90 de zile de la data intrării în vigoare a prezentei legi și se publică în Monitorul Oficial al României, Partea I.
@@ -57,12 +57,7 @@ g) criterii cu privire la informațiile/faptele înscrise în cazierul fiscal.
 
 > (la 20-01-2019, Articolul 7 din Capitolul II , Titlul I a fost completat de Punctul 1^-1, Punctul 22, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
 
-> (la 01-01-2026, Alineatul (10) , Articolul 7 , Capitolul II , Titlul I a fost modificat de Punctul 4. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 188 din 28 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1272 din 29 decembrie 2022 )
-
-> Conform articolului V din ORDONANȚA DE URGENȚĂ nr. 13 din 5 martie 2026, publicată în MONITORUL OFICIAL nr. 181 din 9 martie 2026, aplicarea dispozițiilor art. 7 alin. (10) din Legea nr. 207/2015 privind Codul de procedură fiscală, cu modificările și completările ulterioare, se suspendă până la data de 31 decembrie 2026.
-
-> Începând cu data de 01-01-2027, conform prevederilor punctului 1 al articolului 12, Capitolul I din ORDONANȚA DE URGENȚĂ nr. 54 din 18 decembrie 2026, publicată în MONITORUL OFICIAL nr. 1.038 din 19 decembrie 2026, coroborate cu prevederile alineatului (5) al articolului 69, Capitolul III din același act normativ, la articolul 7, alineatul (10) se modifică și va avea următorul cuprins:
-> (10) Analiza de risc se efectuează periodic, caz în care organul fiscal stabilește și clasa/subclasa de risc fiscal a contribuabilului.
+> (la 01-01-2027, Alineatul (10) , Articolul 7 , Capitolul II , Titlul I a fost modificat de Punctul 1. , Articolul 12 , Capitolul I din ORDONANȚA DE URGENȚĂ nr. 54 din 18 decembrie 2026, publicată în MONITORUL OFICIAL nr. 1038 din 19 decembrie 2026 )
 
 > Începând cu data de 01-07-2027, conform prevederilor punctului 2 al articolului 12, Capitolul I din ORDONANȚA DE URGENȚĂ nr. 54 din 18 decembrie 2026, publicată în MONITORUL OFICIAL nr. 1.038 din 19 decembrie 2026, coroborate cu prevederile alineatului (5) al articolului 69, Capitolul III din același act normativ, la articolul 7, după alineatul (10) se introduce un nou alineat, alin. (10^1), cu următorul cuprins:
 > (10^1) Informația privind clasa/subclasa de risc fiscal se pune la dispoziția contribuabilului în sistemul de comunicare electronică dezvoltat de Ministerul Finanțelor/A.N.A.F., prevăzut la art. 79, cu excepția cazului în care obiective de interes general justifică restrângerea accesului la această informație.
