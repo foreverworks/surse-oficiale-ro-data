@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "68"
 path: ["Titlul IV","Capitolul II"]
-since: "2026-10-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/314311"
+since: "2027-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/171282"
 ---
 
 # Articolul 68 - Reguli generale de stabilire a venitului net anual din activități independente, determinat în sistem real, pe baza datelor din contabilitate
@@ -40,6 +40,7 @@ j) să fie efectuate în scopul desfășurării activității și reglementate p
 k) în cazul activelor neamortizabile prevăzute la art. 28 alin. (4), cheltuielile sunt deductibile la momentul înstrăinării și reprezintă prețul de cumpărare sau valoarea stabilită prin expertiză tehnică la data dobândirii, după caz.
 (4^1) Sunt cheltuieli deductibile cheltuielile efectuate pentru organizarea și desfășurarea învățământului profesional și tehnic și învățământului dual preuniversitar și universitar, în conformitate cu reglementările legale din domeniul educației naționale, cu excepția cheltuielilor cu amortizarea care sunt deductibile potrivit prevederilor alin. (4) lit. d).
 (4^2) Sunt cheltuieli deductibile contravaloarea testelor medicale de diagnosticare a infecției COVID-19 efectuate pentru contribuabil, cu scopul depistării și prevenirii răspândirii coronavirusului SARS-CoV-2, pentru asigurarea desfășurării activității, individual sau într-o formă de asociere, pe perioada instituirii stării de urgență sau de alertă, potrivit legii.
+(4^3) Sunt cheltuieli deductibile cheltuielile reprezentând contribuții efectuate în conturile de economii și de investiții CEID, potrivit legii, plătite de către contribuabil, indiferent dacă activitatea se desfășoară individual sau într-o formă de asociere.
 (5) Următoarele cheltuieli sunt deductibile limitat:
 a) cheltuielile pentru acordarea de burse private, efectuate conform legii, în limita unei cote de 5% din baza de calcul determinată conform alin. (6);
 b) cheltuielile de protocol, în limita unei cote de 2% din baza de calcul determinată conform alin. (6);
@@ -111,8 +112,8 @@ c) în venitul brut al activității care urmează să se transforme/schimbe se 
 
 > (la 26-10-2020, Articolul 68 din Capitolul II , Titlul IV a fost completat de Punctul 1, Articolul 20, Capitolul III din ORDONANȚA DE URGENȚĂ nr. 181 din 22 octombrie 2020, publicată în MONITORUL OFICIAL nr. 988 din 26 octombrie 2020 )
 
-> Începând cu data de 01-01-2027, potrivit pct. 2 al art. 19 coroborat cu art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, la articolul 68, după alineatul (4^2) se introduce un nou alineat, alin. (4^3), cu următorul cuprins:
-> (4^3) Sunt cheltuieli deductibile cheltuielile reprezentând contribuții efectuate în conturile de economii și de investiții CEID, potrivit legii, plătite de către contribuabil, indiferent dacă activitatea se desfășoară individual sau într-o formă de asociere.
+> (la 01-01-2027, Articolul 68 , Capitolul II , Titlul IV a fost completat de Punctul 2. , Articolul 19 , Capitolul II din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026 )
+
 > Conform art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, prin derogare de la prevederile art. 4 din Legea nr. 227/2015, cu modificările și completările ulterioare, prevederile art. 19 din Legea 202/2026 intră în vigoare la data de 1 ianuarie a anului următor publicării acesteia în Monitorul Oficial al României, Partea I, și se aplică contribuțiilor plătite și veniturilor realizate din conturile de economii și de investiții începând cu aceeași dată.
 
 > (la 01-01-2024, Litera a), Alineatul (5), Articolul 68, Capitolul II, Titlul IV a fost modificată de Punctul 46., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )

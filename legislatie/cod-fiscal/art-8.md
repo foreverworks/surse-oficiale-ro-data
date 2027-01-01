@@ -3,7 +3,7 @@ code: "cod-fiscal"
 kind: "article"
 article: "8"
 path: ["Titlul I","Capitolul III"]
-since: "2026-10-25"
+since: "2027-01-01"
 source: "https://legislatie.just.ro/Public/DetaliiDocument/171282"
 ---
 
@@ -21,7 +21,12 @@ e) păstrarea unui loc fix de activitate numai în scopul achiziționării de pr
 f) păstrarea unui loc fix de activitate numai în scopul desfășurării de activități cu caracter pregătitor sau auxiliar de către un nerezident;
 g) păstrarea unui loc fix de activitate numai pentru o combinație a activităților prevăzute la lit. a)-f), cu condiția ca întreaga activitate desfășurată în locul fix să fie de natură pregătitoare sau auxiliară.
 (5) Prin excepție de la prevederile alin. (1) și (2), un nerezident este considerat a avea un sediu permanent în România, în ceea ce privește activitățile pe care o persoană, alta decât un agent cu statut independent, le întreprinde în numele nerezidentului, dacă persoana acționează în România în numele nerezidentului și dacă este îndeplinită una dintre următoarele condiții:
-a) persoana este autorizată și exercită în România autoritatea de a încheia contracte în numele nerezidentului, cu excepția cazurilor în care activitățile respective sunt limitate la cele prevăzute la alin. (4) lit. a)-f);
+a) persoana este autorizată și exercită în România autoritatea de a încheia contracte sau are în mod curent rolul principal în procesul de încheiere a contractelor care se semnează în mod obișnuit, fără modificări semnificative din partea societății nerezidente, iar aceste contracte sunt:
+(i) în numele societății nerezidente; sau
+(ii) pentru a transfera dreptul de proprietate sau pentru a acorda dreptul de utilizare a unor proprietăți deținute de către acea societate sau pe care acea societate are dreptul de a le utiliza; sau
+(iii) pentru prestarea unor servicii de către acea societate nerezidentă,
+cu excepția cazurilor în care activitățile respective sunt limitate la cele prevăzute la alin. (4) lit. a)-f).
+Expresia «încheie contracte» vizează situațiile în care un contract este încheiat fără nicio negociere activă a termenilor acelui contract sau este încheiat în România, conform legii, chiar dacă acel contract este semnat în afara României. O persoană care negociază în România toate elementele și detaliile unui contract care angajează compania nerezidentă se consideră că a încheiat contractul în România, chiar dacă acel contract este semnat de o altă persoană în afara României;
 b) persoana menține în România un stoc de produse sau bunuri din care livrează produse sau bunuri în numele nerezidentului.
 (6) Un nerezident nu se consideră că are un sediu permanent în România dacă doar desfășoară activitate în România prin intermediul unui broker, agent, comisionar general sau al unui agent intermediar având un statut independent, în cazul în care această activitate este activitatea obișnuită a agentului, conform descrierii din documentele constitutive. Dacă activitățile unui astfel de agent sunt desfășurate integral sau aproape integral în numele nerezidentului, iar în relațiile comerciale și financiare dintre nerezident și agent există condiții diferite de acelea care ar exista între persoane independente, agentul nu se consideră ca fiind agent cu statut independent.
 (7) Un nerezident nu se consideră că are un sediu permanent în România numai dacă acesta controlează sau este controlat de un rezident ori de o persoană ce desfășoară o activitate în România prin intermediul unui sediu permanent sau altfel.
@@ -30,10 +35,4 @@ b) persoana menține în România un stoc de produse sau bunuri din care livreaz
 
 ## Note
 
-> Începând cu data de 01-01-2027, potrivit art. I coroborat cu art. II din LEGEA nr. 213 din 12 noiembrie 2026, publicată în MONITORUL OFICIAL nr. 945 din 12 noiembrie 2026, la articolul 8 alineatul (5), litera a) se modifică și va avea următorul cuprins:
-> a) persoana este autorizată și exercită în România autoritatea de a încheia contracte sau are în mod curent rolul principal în procesul de încheiere a contractelor care se semnează în mod obișnuit, fără modificări semnificative din partea societății nerezidente, iar aceste contracte sunt:
-> (i) în numele societății nerezidente; sau
-> (ii) pentru a transfera dreptul de proprietate sau pentru a acorda dreptul de utilizare a unor proprietăți deținute de către acea societate sau pe care acea societate are dreptul de a le utiliza; sau
-> (iii) pentru prestarea unor servicii de către acea societate nerezidentă,
-> cu excepția cazurilor în care activitățile respective sunt limitate la cele prevăzute la alin. (4) lit. a)-f).
-> Expresia «încheie contracte» vizează situațiile în care un contract este încheiat fără nicio negociere activă a termenilor acelui contract sau este încheiat în România, conform legii, chiar dacă acel contract este semnat în afara României. O persoană care negociază în România toate elementele și detaliile unui contract care angajează compania nerezidentă se consideră că a încheiat contractul în România, chiar dacă acel contract este semnat de o altă persoană în afara României;
+> (la 01-01-2027, Litera a) , Alineatul (5) , Articolul 8 , Capitolul III , Titlul I a fost modificată de Articolul I din LEGEA nr. 213 din 12 noiembrie 2026, publicată în MONITORUL OFICIAL nr. 945 din 12 noiembrie 2026 )

@@ -1,10 +1,11 @@
 {
   "title": "CODUL FISCAL din 8 septembrie 2015 (Legea nr. 227/2015)",
   "form": "consolidated",
-  "consolidation": "2026-12-27",
+  "consolidation": "2027-01-01",
   "document_id": 171282,
   "versions": [
-    {"document_id":171282,"consolidated_on":"2026-10-25"},
+    {"document_id":171282,"consolidated_on":"2027-01-01"},
+    {"document_id":315385,"consolidated_on":"2026-10-25"},
     {"document_id":314311,"consolidated_on":"2026-10-18"},
     {"document_id":312601,"consolidated_on":"2026-08-08"},
     {"document_id":311622,"consolidated_on":"2026-07-01"},

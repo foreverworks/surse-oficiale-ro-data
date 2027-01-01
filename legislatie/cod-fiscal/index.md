@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2026-12-27"
+consolidation: "2027-01-01"
 document_id: 171282
 source: "https://legislatie.just.ro/Public/DetaliiDocument/171282"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2026-12-27. Source: https://legislatie.just.ro/Public/DetaliiDocument/171282
+Legea nr. 227/2015, consolidated form in force from 2027-01-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/171282
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -143,13 +143,14 @@ Legea nr. 227/2015, consolidated form in force from 2026-12-27. Source: https://
 - [Articolul 89 - Impozitarea venitului net din cedarea folosinței bunurilor](art-89.md)
 - [Articolul 90](art-90.md)
 - [Articolul 91 - Definirea veniturilor din investiții](art-91.md)
-- [Articolul 92 - Definirea veniturilor din România din transferul titlurilor de valoare](art-92.md)
+- [Articolul 92 - Definirea veniturilor din România din transferul titlurilor de valoare și a veniturilor reprezentând sume retrase din conturile de economii și de investiții CEI](art-92.md)
 - [Articolul 93 - Venituri neimpozabile](art-93.md)
 - [Articolul 94 - Determinarea câștigului/pierderii din transferul titlurilor de valoare, altele decât instrumentele financiare derivate, precum și din transferul aurului de investiții](art-94.md)
 - [Articolul 95 - Stabilirea venitului din operațiuni cu instrumentele financiare derivate, efectuate prin intermediari definiți potrivit legislației în materie](art-95.md)
 - [Articolul 95^1 - Stabilirea venitului din operațiuni cu instrumentele financiare derivate, care nu sunt efectuate prin intermediari definiți potrivit legislației în materie](art-95_1.md)
 - [Articolul 96 - Determinarea câștigului net anual/pierderii nete anuale din transferul titlurilor de valoare și orice alte operațiuni cu instrumente financiare, care nu sunt efectuate prin entitățile prevăzute la art. 96^1 alin. (1), precum și din transferul aurului de investiții](art-96.md)
 - [Articolul 96^1 - Stabilirea obligațiilor intermediarilor definiți potrivit legislației în materie, societăților de administrare a investițiilor, societăților de investiții autoadministrate și administratorilor de fonduri de investiții alternative, rezidenți fiscali români sau nerezidenți care au în România un sediu permanent ce are calitatea de intermediar](art-96_1.md)
+- [Articolul 96^2 - Stabilirea impozitului pe veniturile realizate din conturile de economii și de investiții CEI](art-96_2.md)
 - [Articolul 97 - Reținerea impozitului din veniturile din investiții](art-97.md)
 - [Articolul 97^1 - Stabilirea impozitului pentru unele venituri din dobânzi](art-97_1.md)
 - [Articolul 98 - Impozitarea câștigului net anual impozabil](art-98.md)

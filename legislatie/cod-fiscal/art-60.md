@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "60"
 path: ["Titlul IV","Capitolul I"]
-since: "2026-10-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/314311"
+since: "2027-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/171282"
 ---
 
 # Articolul 60 - Scutiri
@@ -25,6 +25,7 @@ c) statul de plată aferent veniturilor din salarii și asimilate salariilor, ob
 4. Abrogat.
 5. Abrogat.
 6. Prosumatorii persoane fizice, altele decât cele organizate conform Ordonanței de urgență a Guvernului nr. 44/2008 privind desfășurarea activităților economice de către persoanele fizice autorizate, întreprinderile individuale și întreprinderile familiale, aprobată cu modificări și completări prin Legea nr. 182/2016, pentru veniturile obținute din vânzarea energiei electrice la furnizorii de energie electrică cu care respectivii prosumatori au încheiate contracte de furnizare a energiei electrice, dacă centralele electrice de producere a energiei electrice din surse regenerabile pe care le dețin au puterea electrică instalată de cel mult 27 kW pe loc de consum.
+6^1. persoanele fizice, titulari și/sau moștenitori ai conturilor de economii și de investiții CEI-S, pentru veniturile reprezentând sumele retrase din aceste conturi, potrivit legii.
 7. Abrogat.
 
 ## Note
@@ -43,8 +44,8 @@ c) statul de plată aferent veniturilor din salarii și asimilate salariilor, ob
 
 > (la 24-12-2020, Punctul 6. din Articolul 60 , Capitolul I , Titlul IV a fost modificat de Punctul 28, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
-> Începând cu data de 01-01-2027, potrivit pct. 1 al art. 19 coroborat cu art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, la articolul 60, după punctul 6 se introduce un nou punct, pct. 6^1, cu următorul cuprins:
-> 6^1. persoanele fizice, titulari și/sau moștenitori ai conturilor de economii și de investiții CEI-S, pentru veniturile reprezentând sumele retrase din aceste conturi, potrivit legii.
+> (la 01-01-2027, Articolul 60 , Capitolul I , Titlul IV a fost completat de Punctul 1. , Articolul 19 , Capitolul II din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026 )
+
 > Conform art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, prin derogare de la prevederile art. 4 din Legea nr. 227/2015, cu modificările și completările ulterioare, prevederile art. 19 din Legea 202/2026 intră în vigoare la data de 1 ianuarie a anului următor publicării acesteia în Monitorul Oficial al României, Partea I, și se aplică contribuțiilor plătite și veniturilor realizate din conturile de economii și de investiții începând cu aceeași dată.
 
 > (la 01-01-2025, Punctul 7. , Articolul 60 , Capitolul I , Titlul IV a fost abrogat de Punctul 7. , Articolul LXIV din ORDONANȚA DE URGENȚĂ nr. 156 din 30 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1334 din 31 decembrie 2024 )

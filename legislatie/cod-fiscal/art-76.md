@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "76"
 path: ["Titlul IV","Capitolul III"]
-since: "2026-12-26"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/317403"
+since: "2027-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/171282"
 ---
 
 # Articolul 76 - Definirea veniturilor din salarii și asimilate salariilor
@@ -40,7 +40,7 @@ r^1) veniturile obținute de către persoanele fizice care desfășoară activit
 s) orice alte sume sau avantaje în bani ori în natură.
 (3) Avantajele, în bani sau în natură, primite în legătură cu o activitate menționată la alin. (1) și (2), precum și cele primite de la terți ca urmare a unei relații contractuale între părți, cu excepția celor prevăzute la alin. (4), includ, însă nu sunt limitate la:
 a) utilizarea oricărui bun, inclusiv a unui vehicul de orice tip, din patrimoniul afacerii sau închiriat de la o terță persoană, în scop personal, cu excepția deplasării pe distanță dus-întors de la domiciliu sau reședință la locul de muncă/locul desfășurării activității;
-a^1) veniturile prevăzute la alin. (4^1) lit. d)-f) și h)-j), pentru partea care depășește limitele prevăzute la alin. (4^1);
+a^1) veniturile prevăzute la alin. (4^1) lit. d)-f) și h)-k), pentru partea care depășește limitele prevăzute la alin. (4^1);
 b) cazare, hrană, îmbrăcăminte, personal pentru munci casnice, precum și alte bunuri sau servicii oferite gratuit ori la un preț mai mic decât prețul pieței, altele decât cele care se încadrează în limitele prevăzute la alin. (4^1) lit. b) și c);
 c) împrumuturi nerambursabile;
 d) anularea unei creanțe a angajatorului asupra angajatului;
@@ -103,6 +103,7 @@ h) contravaloarea abonamentelor suportate de angajator pentru angajații proprii
 i) sumele suportate de către angajator pentru plasarea copiilor angajaților proprii în unități de educație timpurie, potrivit legii, în limita stabilită de acesta, dar nu mai mult de 1.500 lei/lună pentru fiecare copil. În cazul sumelor plătite direct de către angajat, acestea se acordă de către angajator, în limita aceluiași plafon, pe baza documentelor justificative prezentate de angajat.
 Suma se acordă unui singur părinte, astfel cum este definit la art. 77 alin. (11), la un singur angajator, prin prezentarea unei declarații pe propria răspundere din partea părintelui. În situația în care desfășoară activitate la mai mulți angajatori, angajatul are obligația să declare că nu beneficiază de astfel de plăți de la un alt angajator;
 j) diferența favorabilă dintre dobânda preferențială stabilită prin negociere și dobânda practicată pe piață, pentru credite și depozite.
+k) contribuțiile în conturile de economii și de investiții CEI-D, potrivit legii, suportate de angajator pentru angajații proprii, la locul unde se află funcția de bază, astfel cum este prevăzut în contractul de muncă sau în regulamentul intern.
 (4^2) Ordinea în care veniturile prevăzute la alin. (4^1) se includ în plafonul lunar de cel mult 33% din salariul de bază corespunzător locului de muncă ocupat sau din solda lunară/salariul lunar acordată/acordat potrivit legii se stabilește de angajator.
 (5) Avantajele primite în bani și în natură și imputate salariatului în cauză nu se impozitează.
 (6) Indemnizațiile și orice alte sume de aceeași natură, primite pe perioada delegării în altă localitate, în România și în străinătate, se consideră venituri aferente lunii în care se aprobă decontul. Impozitul se calculează și se reține prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii respective, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
@@ -113,7 +114,8 @@ j) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 (11) Sumele reprezentând contravaloarea abonamentelor suportate de angajator pentru angajații proprii, în condițiile alin. (4^1) lit. h) se consideră venituri aferente lunilor corespunzătoare celor pentru care s-a efectuat plata, pe baza documentelor justificative.
 (12) Sumele suportate/acordate de către angajator pentru plasarea copiilor angajaților proprii în unități de educație timpurie, potrivit legii, în condițiile alin. (4^1) lit. i), se consideră venituri aferente lunilor corespunzătoare celor pentru care s-a efectuat plata, pe baza documentelor justificative.
 (13) Sumele reprezentând diferența favorabilă dintre dobânda preferențială stabilită prin negociere și dobânda practicată pe piață, pentru credite și depozite, se consideră venituri aferente fiecăreia dintre lunile în care este scadent creditul, respectiv luna în care se înregistrează în cont dobânda aferentă depozitului.
-(14) Impozitul datorat în cazul sumelor prevăzute la alin. (8)-(13) se calculează și se reține prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii în care se consideră venit, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
+(13^1) Sumele reprezentând contribuții efectuate în conturile de economii și de investiții CEI-D potrivit legii, suportate de angajator pentru angajații proprii, în condițiile alin. (4^1) lit. k), se consideră venituri aferente lunii în care s-a efectuat plata.
+(14) Impozitul datorat în cazul sumelor prevăzute la alin. (8)-(13^1) se calculează și se reține prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii în care se consideră venit, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
 
 ## Note
 
@@ -182,10 +184,8 @@ j) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 
 > (la 24-12-2020, Prima teză a alineatului (3) din Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 35, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
-> (la 01-01-2024, Litera a^1), Articolul 76, Capitolul III, Titlul IV a fost modificată de Punctul 53., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+> (la 01-01-2027, Litera a^1) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 3. , Articolul 19 , Capitolul II din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026 )
 
-> Începând cu data de 01-01-2027, potrivit pct. 3 al art. 19 coroborat cu art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, la articolul 76 alineatul (3), litera a^1) se modifică și va avea următorul cuprins:
-> a^1) veniturile prevăzute la alin. (4^1) lit. d)-f) și h)-k), pentru partea care depășește limitele prevăzute la alin. (4^1);
 > Conform art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, prin derogare de la prevederile art. 4 din Legea nr. 227/2015, cu modificările și completările ulterioare, prevederile art. 19 din Legea 202/2026 intră în vigoare la data de 1 ianuarie a anului următor publicării acesteia în Monitorul Oficial al României, Partea I, și se aplică contribuțiilor plătite și veniturilor realizate din conturile de economii și de investiții începând cu aceeași dată.
 
 > (la 01-01-2023, Litera b) din Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 34, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
@@ -259,8 +259,8 @@ j) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 
 > (la 01-01-2024, Alineatul (4^1), Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 57., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
-> Începând cu data de 01-01-2027, potrivit pct. 4 al art. 19 coroborat cu art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, la articolul 76 alineatul (4^1), după litera j) se introduce o nouă literă, lit. k), cu următorul cuprins:
-> k) contribuțiile în conturile de economii și de investiții CEI-D, potrivit legii, suportate de angajator pentru angajații proprii, la locul unde se află funcția de bază, astfel cum este prevăzut în contractul de muncă sau în regulamentul intern;
+> (la 01-01-2027, Alineatul (4^1) , Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 4. , Articolul 19 , Capitolul II din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026 )
+
 > Conform art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, prin derogare de la prevederile art. 4 din Legea nr. 227/2015, cu modificările și completările ulterioare, prevederile art. 19 din Legea 202/2026 intră în vigoare la data de 1 ianuarie a anului următor publicării acesteia în Monitorul Oficial al României, Partea I, și se aplică contribuțiilor plătite și veniturilor realizate din conturile de economii și de investiții începând cu aceeași dată.
 
 > (la 01-01-2023, Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 39, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, cu modificările aduse de pct. 1 al art. LIV, Cap. II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 9 decembrie 2022 )
@@ -298,12 +298,10 @@ j) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 
 > (la 01-01-2024, Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 59., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
-> Începând cu data de 01-01-2027, potrivit pct. 5 al art. 19 coroborat cu art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, la articolul 76, după alineatul (13) se introduce un nou alineat, alin. (13^1), cu următorul cuprins:
-> (13^1) Sumele reprezentând contribuții efectuate în conturile de economii și de investiții CEI-D potrivit legii, suportate de angajator pentru angajații proprii, în condițiile alin. (4^1) lit. k), se consideră venituri aferente lunii în care s-a efectuat plata.
+> (la 01-01-2027, Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 5. , Articolul 19 , Capitolul II din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026 )
+
 > Conform art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, prin derogare de la prevederile art. 4 din Legea nr. 227/2015, cu modificările și completările ulterioare, prevederile art. 19 din Legea 202/2026 intră în vigoare la data de 1 ianuarie a anului următor publicării acesteia în Monitorul Oficial al României, Partea I, și se aplică contribuțiilor plătite și veniturilor realizate din conturile de economii și de investiții începând cu aceeași dată.
 
-> (la 01-01-2024, Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 59., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+> (la 01-01-2027, Alineatul (14) , Articolul 76 , Capitolul III , Titlul IV a fost modificat de Punctul 6. , Articolul 19 , Capitolul II din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026 )
 
-> Începând cu data de 01-01-2027, potrivit pct. 6 al art. 19 coroborat cu art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, la articolul 76, alineatul (14) se modifică și va avea următorul cuprins:
-> (14) Impozitul datorat în cazul sumelor prevăzute la alin. (8)-(13^1) se calculează și se reține prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii în care se consideră venit, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
 > Conform art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, prin derogare de la prevederile art. 4 din Legea nr. 227/2015, cu modificările și completările ulterioare, prevederile art. 19 din Legea 202/2026 intră în vigoare la data de 1 ianuarie a anului următor publicării acesteia în Monitorul Oficial al României, Partea I, și se aplică contribuțiilor plătite și veniturilor realizate din conturile de economii și de investiții începând cu aceeași dată.
